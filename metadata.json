@@ -1,0 +1,8 @@
+
+{
+  "name": "DC Studio",
+  "description": "Premier architectural and interior design firm specializing in transforming spaces into captivating experiences through innovation and elegance.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
